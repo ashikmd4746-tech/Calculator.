@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Hacker Calculator",
+  "version": "1.0",
+  "description": "Hacker style calculator extension",
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
